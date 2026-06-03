@@ -1,0 +1,160 @@
+* { 
+  box-sizing: border-box; 
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; 
+}
+
+/* Magia para centrar todo en la mitad de la pantalla */
+body { 
+  background-color: #f3f4f6; 
+  margin: 0; 
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  min-height: 100vh; 
+}
+
+.app-container { 
+  width: 100%; 
+  max-width: 500px; /* Un poco más ancho para mayor legibilidad */
+  padding: 20px; 
+}
+
+.card { 
+  background: white; 
+  padding: 40px; 
+  border-radius: 20px; 
+  box-shadow: 0 10px 40px rgba(76, 29, 149, 0.1); 
+  border: 1px solid #ede9fe; 
+}
+
+h1 { 
+  font-size: 1.8rem; 
+  color: #1f2937; 
+  text-align: center; 
+  margin-top: 0;
+  margin-bottom: 30px; 
+  font-weight: 800; 
+  letter-spacing: -0.5px; 
+}
+
+h2 { 
+  font-size: 1.3rem; 
+  color: #4c1d95; 
+  border-bottom: 2px solid #ede9fe; 
+  padding-bottom: 12px; 
+  margin-bottom: 20px;
+}
+
+.input-group { margin-bottom: 20px; }
+
+label { 
+  display: block; 
+  font-size: 0.95rem; 
+  color: #4b5563; 
+  margin-bottom: 8px; 
+  font-weight: 600; 
+}
+
+input { 
+  width: 100%; 
+  padding: 16px; 
+  border: 2px solid #e5e7eb; 
+  border-radius: 12px; 
+  font-size: 1.1rem; 
+  outline: none; 
+  transition: all 0.2s; 
+  color: #1f2937; 
+  background: #f9fafb; 
+}
+
+input:focus { 
+  border-color: #7c3aed; 
+  background: white; 
+  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.1); 
+}
+
+button { 
+  width: 100%; 
+  padding: 16px; 
+  background-color: #4c1d95; 
+  color: white; 
+  border: none; 
+  border-radius: 12px; 
+  font-size: 1.1rem; 
+  font-weight: 700; 
+  cursor: pointer; 
+  transition: all 0.2s; 
+  margin-top: 15px; 
+}
+
+button:hover:not(:disabled) { 
+  background-color: #3b0764; 
+  transform: translateY(-2px); 
+}
+
+button:disabled { 
+  background-color: #e5e7eb; 
+  color: #9ca3af; 
+  cursor: not-allowed; 
+  transform: none; 
+}
+
+.btn-secondary { background-color: #f3f4f6; color: #4b5563; margin-top: 25px; }
+.btn-secondary:hover { background-color: #e5e7eb; }
+
+.error-box { 
+  background: #fef2f2; 
+  color: #dc2626; 
+  padding: 16px; 
+  border-radius: 12px; 
+  font-size: 1rem; 
+  margin-bottom: 24px; 
+  text-align: center; 
+  font-weight: 500;
+  border: 1px solid #fee2e2; 
+}
+
+.success-box { 
+  background: #f5f3ff; 
+  color: #4c1d95; 
+  padding: 20px; 
+  border-radius: 12px; 
+  margin-bottom: 24px; 
+  border: 1px solid #ede9fe; 
+  text-align: center;
+}
+
+.success-title { margin: 0 0 8px 0; font-size: 1rem; color: #6d28d9; }
+.user-name { margin: 0; font-weight: 700; font-size: 1.15rem; color: #3b0764; }
+
+.data-section { 
+  background: #faf5ff; 
+  padding: 20px; 
+  border-radius: 12px; 
+  margin-bottom: 20px; 
+  border: 1px solid #f3e8ff; 
+}
+
+.data-section h3 { 
+  margin: 0 0 10px 0; 
+  font-size: 1.05rem; 
+  color: #4c1d95; 
+}
+
+.data-section p { 
+  margin: 0; 
+  line-height: 1.6; 
+  font-size: 1.05rem;
+  color: #374151;
+}
+
+.highlight-text {
+  font-weight: 500;
+  color: #10b981 !important; /* Verde de éxito para la caché */
+}
+
+.fade-in { animation: fadeIn 0.4s ease-in-out; }
+@keyframes fadeIn { 
+  from { opacity: 0; transform: translateY(10px); } 
+  to { opacity: 1; transform: translateY(0); } 
+}
